@@ -1,0 +1,17 @@
+
+{% extends 'base.html' %}
+
+{% block title %}登録完了{% endblock %}
+
+{% block contents %}
+<div class="container my-4">
+    <div class="card p-4 shadow-sm">
+        <h2 class="mb-3">🎉 アカウント登録が完了しました</h2>
+
+        <p>アカウントの作成が正常に完了し、登録したメールアドレス宛に確認メールを送信しました。</p>
+        <p>もし届いていない場合は迷惑メールフォルダに入れられている可能性がありますので確認してください。</p>
+
+        <a href="{% url 'bbs:index' %}" class="btn btn-primary mt-3">掲示板へ進む</a>
+    </div>
+</div>
+{% endblock %}

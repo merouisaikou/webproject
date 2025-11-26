@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}送信完了{% endblock %}
+
+{% block contents %}
+<div class="container my-4">
+
+<h2>お問い合わせありがとうございました！</h2>
+<p>送信が完了しました。</p>
+<a href="{% url 'bbs:index' %}">トップへ戻る</a>
+
+</div>
+{% endblock %}

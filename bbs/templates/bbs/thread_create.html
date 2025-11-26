@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block contents %}<h2>スレッド作成</h2><form method='post'>{% csrf_token %}{{ form.as_p }}<button>作成</button></form>{% endblock %}
